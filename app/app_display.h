@@ -6,10 +6,14 @@
 
 
 
+
+extern uint8_t machine_state;      // 0:停机 1:运行
+
+
+
+
+
 void app_display_show(void);
-
-
-
 void app_display_init(void);
 
 

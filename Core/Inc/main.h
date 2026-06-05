@@ -69,6 +69,8 @@ void Error_Handler(void);
 #define key4_Pin GPIO_PIN_4
 #define key4_GPIO_Port GPIOA
 #define key4_EXTI_IRQn EXTI4_IRQn
+#define motoren_Pin GPIO_PIN_5
+#define motoren_GPIO_Port GPIOA
 #define oled_scl_Pin GPIO_PIN_6
 #define oled_scl_GPIO_Port GPIOB
 #define oled_sda_Pin GPIO_PIN_7

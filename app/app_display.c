@@ -13,7 +13,6 @@
 
 uint8_t page_flag = 0; //页面标志，0表示速度页面，1表示状态页面
 uint8_t machine_id = 1; //机器ID，初始值为1
-uint8_t machine_state = 0; //机器状态，0表示空闲，1表示运行
 int16_t set_nums = 0; //设定速度数值，初始值为0
 int16_t enc_speed = 0; //编码器读取的速度，初始值为0
 
